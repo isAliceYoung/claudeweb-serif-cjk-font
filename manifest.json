@@ -6,7 +6,7 @@
   "name": "claudeweb-serif-cjk-font",
   "displayName": "Serif CJK Font Pack",
   "version": "1.2.0",
-  "description": "Adds Serif CJK (Full & Bold CJK) web fonts to ClaudeWeb Settings -> Appearance -> Fonts.",
+  "description": "提供 Serif CJK（Full / Bold CJK）衬线中文字体，请到 设置-外观-字体 进行更换",
   "author": "isAliceYoung",
   "icon": "icon.svg",
   "build": {
