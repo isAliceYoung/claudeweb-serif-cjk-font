@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isAlexYoung/ClaudeWeb/main/doc/plugin-sdk/manifest.schema.json",
+  "manifestVersion": 2,
+  "minPluginApi": 2,
+  "requiredCapabilities": ["fonts-v1"],
+  "name": "claudeweb-serif-cjk-font",
+  "displayName": "Serif CJK Font Pack",
+  "version": "1.2.0",
+  "description": "Adds Serif CJK (Full & Bold CJK) web fonts to ClaudeWeb Settings -> Appearance -> Fonts.",
+  "author": "isAliceYoung",
+  "icon": "icon.svg",
+  "build": {
+    "mode": "prebuilt",
+    "integrity": {
+      "fonts/AnthropicSerifWebText-Full.woff2": "sha256-8fb6a79beeb7ea04a4999f72be74b2eeaac367cb79e13e42830e3ff4ebb28d39",
+      "fonts/AnthropicSerifWebText-CJK-Only-Bold.woff2": "sha256-f336b0212083d95733e10cbfc99ddcb730e2c17f395d0bd2b5eb164153fe854e"
+    }
+  },
+  "fonts": [
+    {
+      "id": "serif-cjk-full",
+      "label": "Serif CJK (Full)",
+      "family": "Serif CJK Full",
+      "targets": ["chat", "ui"],
+      "fallback": "serif",
+      "faces": [
+        {
+          "src": "fonts/AnthropicSerifWebText-Full.woff2",
+          "weight": "400",
+          "style": "normal",
+          "display": "swap"
+        }
+      ]
+    },
+    {
+      "id": "serif-cjk-bold",
+      "label": "Serif CJK (Bold CJK)",
+      "family": "Serif CJK Bold",
+      "targets": ["chat", "ui"],
+      "fallback": "serif",
+      "faces": [
+        {
+          "src": "fonts/AnthropicSerifWebText-CJK-Only-Bold.woff2",
+          "weight": "400",
+          "style": "normal",
+          "display": "swap"
+        }
+      ]
+    }
+  ]
+}
